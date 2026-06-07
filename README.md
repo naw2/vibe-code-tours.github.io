@@ -75,3 +75,4 @@ When the domain is purchased and pointed at GitHub Pages:
 - Curriculum content: CC-BY-SA 4.0
 - Code: MIT
 - Logo + visuals: CC-BY-SA 4.0
+# Verified student identity: naw2
